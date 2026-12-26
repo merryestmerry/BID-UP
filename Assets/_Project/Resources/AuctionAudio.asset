@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2bb6cffb1cf01e40b92d773538550bc, type: 3}
+  m_Name: AuctionAudio
+  m_EditorClassIdentifier: Assembly-CSharp::Auction.AuctionAudio
+  _titleBgm: {fileID: 11400000, guid: 13d388b1b04bd814a810e5a65971dfdf, type: 2}
+  _openingBgm: {fileID: 11400000, guid: 13d388b1b04bd814a810e5a65971dfdf, type: 2}
+  _winEndingBgm: {fileID: 11400000, guid: 13d388b1b04bd814a810e5a65971dfdf, type: 2}
+  _loseEndingBgm: {fileID: 11400000, guid: 80cb66bb846ad464d9be88cbd2ab8c95, type: 2}
+  _winResultBgm: {fileID: 11400000, guid: 13d388b1b04bd814a810e5a65971dfdf, type: 2}
+  _loseResultBgm: {fileID: 11400000, guid: 80cb66bb846ad464d9be88cbd2ab8c95, type: 2}
+  _normalBgm: {fileID: 11400000, guid: b8bc06494d319084bb2207cd78e664e8, type: 2}
+  _finalBgm: {fileID: 11400000, guid: ce46b12cf76b6e146baf5f48d9681215, type: 2}
+  _fadeOutSeconds: 0.65
+  _ui: {fileID: 11400000, guid: 4aeea38c4eb15924483ba1769e0c0465, type: 2}
+  _playerBid: {fileID: 11400000, guid: 773fdc47532079c4ab6efd961579986d, type: 2}
+  _countBid: {fileID: 11400000, guid: add76eab16ac0364d8e43addba74ca3b, type: 2}
+  _hammer: {fileID: 11400000, guid: 9de6d982d5c17da4d897d8aac7b169ab, type: 2}
+  _sold: {fileID: 11400000, guid: 4899fb37a96c860429a24957d5e3ea1b, type: 2}
+  _fanfare: {fileID: 11400000, guid: a5c703361ee8efd49871792e2005fa24, type: 2}
+  _finale: {fileID: 11400000, guid: c3615807abaafbb4ab92a216324bd9c5, type: 2}
+  _small: {fileID: 11400000, guid: d2f9937c2727eae4fb2457303ad727d2, type: 2}
+  _medium: {fileID: 11400000, guid: 17d04bf848f27534db145fd0e6703da2, type: 2}
+  _large: {fileID: 11400000, guid: b9cd92be4c92205439390e69f234bf5b, type: 2}
+  _counter: {fileID: 11400000, guid: b9bc805e165d43942a8ba6bbb9b37f61, type: 2}
+  _damage: {fileID: 11400000, guid: d4675a8675f73bb479348b8c7dad3039, type: 2}
